@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="search-container" data-aos="fade-up" data-aos-delay="300">
+                  <div class="search-header">
+                    <h3>Start Your Property Search</h3>
+                    <p>Discover thousands of verified listings</p>
+                  </div>
+
+                  <form action="" class="property-search-form">
+                    <div class="search-grid">
+                      <div class="search-field">
+                        <label for="search-location" class="field-label">name</label>
+                        <input type="text" id="search-location" name="location" placeholder="Enter city or neighborhood" required="">
+                        <i class="bi bi-geo-alt field-icon"></i>
+                      </div>
+
+                      <div class="search-field">
+                        <label for="search-type" class="field-label">Property Type</label>
+                        <select id="search-type" name="property_type" required="">
+                          <option value="">All Types</option>
+                          <option value="house">Single House</option>
+                          <option value="apartment">Apartment</option>
+                          <option value="condo">Condominium</option>
+                          <option value="villa">Villa</option>
+                          <option value="commercial">Commercial</option>
+                        </select>
+                        <i class="bi bi-building field-icon"></i>
+                      </div>
+
+                      <div class="search-field">
+                        <label for="search-budget" class="field-label">Budget Range</label>
+                        <select id="search-budget" name="price_range" required="">
+                          <option value="">Any Price</option>
+                          <option value="0-300000">Under $300K</option>
+                          <option value="300000-600000">$300K - $600K</option>
+                          <option value="600000-900000">$600K - $900K</option>
+                          <option value="900000-1500000">$900K - $1.5M</option>
+                          <option value="1500000+">Above $1.5M</option>
+                        </select>
+                        <i class="bi bi-currency-dollar field-icon"></i>
+                      </div>
+
+                      <div class="search-field">
+                        <label for="search-rooms" class="field-label">Bedrooms</label>
+                        <select id="search-rooms" name="bedrooms">
+                          <option value="">Any</option>
+                          <option value="1">1 Room</option>
+                          <option value="2">2 Rooms</option>
+                          <option value="3">3 Rooms</option>
+                          <option value="4">4 Rooms</option>
+                          <option value="5+">5+ Rooms</option>
+                        </select>
+                        <i class="bi bi-door-open field-icon"></i>
+                      </div>
+                    </div>
+
+                    <button type="submit" class="search-btn">
+                      <i class="bi bi-search"></i>
+                      <span>Find Properties</span>
+                    </button>
+                  </form>
+                </div>
+
+</body>
+</html>
